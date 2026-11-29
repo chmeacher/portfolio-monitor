@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="90">
-<title>Haoming's Portfolio Monitor — 2026-11-30 05:02:25</title>
+<title>Haoming's Portfolio Monitor — 2026-11-30 05:08:06</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -128,13 +128,13 @@ tr:hover td { background: var(--bg3); }
 
 <div class="header">
   <h1>Haoming's Portfolio <span>Monitor</span></h1>
-  <span class="run-time">更新时间: 2026-11-30 05:02:25 | USD/HKD 7.8297 | <span id="live-clock"></span></span>
+  <span class="run-time">更新时间: 2026-11-30 05:08:06 | USD/HKD 7.8297 | <span id="live-clock"></span></span>
 </div>
 
 
 <div class="alert-bar">
   <span>⚡ 需要操作：</span>
-  <span><strong>1</strong> 个期权需要展期</span>
+  <span><strong>2</strong> 个期权需要展期</span>
   <span><strong>1</strong> 个期权可以回购（Delta &lt; 0.1）</span>
 </div>
 
@@ -359,7 +359,7 @@ tr:hover td { background: var(--bg3); }
                   <th class="r">未实现盈亏</th><th>状态 / 建议</th>
                 </tr></thead>
                 <tbody>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH261204C340000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">340.00</td>
@@ -372,15 +372,15 @@ tr:hover td { background: var(--bg3); }
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.738</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.771</span>
           </td>
-          <td class="r mono">55.7%</td>
-          <td class="r mono">16.5450</td>
-          <td class="r mono" style="color:#ef4444">27.5%</td>
-          <td class="r neg">-21,779<span style="font-size:11px;opacity:0.75"> (-107.1%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr></tbody>
+          <td class="r mono">47.4%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#ef4444">22.6%</td>
+          <td class="r neg">-21,779<span style="font-size:11px;opacity:0.75"> (-94.0%)</span></td>
+          <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'detail-rec-HK-TCH261204C340000')">建议 ↗</button></td>
+        </tr><tr id="detail-rec-HK-TCH261204C340000" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.TCH261230C350000<br>行权价 340.0 → 350.0 | 到期 2026-12-30 (+26天)<br>bid=0.0 ask=50.0 mid=25.0<br>delta=0.564451875 iv=36.08 dte=30<br>净权利金: +25.0</div></td></tr></tbody>
               </table>
             </div>
           </td>
@@ -432,12 +432,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.631</span>
+            <span class="mono">0.641</span>
           </td>
-          <td class="r mono">75.7%</td>
-          <td class="r mono">0.9800</td>
-          <td class="r mono" style="color:#f59e0b">53.1%</td>
-          <td class="r neg">-11,320<span style="font-size:11px;opacity:0.75"> (-65.8%)</span></td>
+          <td class="r mono">69.2%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">50.0%</td>
+          <td class="r neg">-11,320<span style="font-size:11px;opacity:0.75"> (-55.7%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr></tbody>
               </table>
@@ -557,7 +557,7 @@ tr:hover td { background: var(--bg3); }
           <td class="r mono" style="color:#ef4444">4.7%</td>
           <td class="r neg">-8,660<span style="font-size:11px;opacity:0.75"> (-189.9%)</span></td>
           <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'detail-rec-HK-ALB261204C82000')">建议 ↗</button></td>
-        </tr><tr id="detail-rec-HK-ALB261204C82000" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.ALB261230C82500<br>行权价 82.0 → 82.5 | 到期 2026-12-30 (+26天)<br>bid=0.0 ask=8.9 mid=4.45<br>delta=0.721180965 iv=48.67 dte=30<br>净权利金: +4.45</div></td></tr></tbody>
+        </tr><tr id="detail-rec-HK-ALB261204C82000" style="display:none"><td colspan="12"><div class="tip-box">无正权利金展期选项，建议等待IV上升后再展期</div></td></tr></tbody>
               </table>
             </div>
           </td>
@@ -668,12 +668,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.602</span>
+            <span class="mono">0.616</span>
           </td>
-          <td class="r mono">101.3%</td>
-          <td class="r mono">3.6500</td>
-          <td class="r mono" style="color:#f59e0b">78.1%</td>
-          <td class="r pos">7,020<span style="font-size:11px;opacity:0.75"> (+18.0%)</span></td>
+          <td class="r mono">51.6%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">62.1%</td>
+          <td class="r pos">7,020<span style="font-size:11px;opacity:0.75"> (+52.6%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr></tbody>
               </table>
@@ -860,7 +860,7 @@ tr:hover td { background: var(--bg3); }
             <span class="mono">0.416</span>
           </td>
           <td class="r mono">83.3%</td>
-          <td class="r mono">0.2700</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-300<span style="font-size:11px;opacity:0.75"> (-34.7%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
@@ -916,12 +916,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.467</span>
+            <span class="mono">0.478</span>
           </td>
-          <td class="r mono">19.7%</td>
-          <td class="r mono">2.7900</td>
+          <td class="r mono">24.5%</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neg">-78<span style="font-size:11px;opacity:0.75"> (+12.0%)</span></td>
+          <td class="r neg">-78<span style="font-size:11px;opacity:0.75"> (-12.3%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
         <tr class="opt-row ">
@@ -1023,7 +1023,7 @@ tr:hover td { background: var(--bg3); }
 <div class="panel">
   <div class="panel-hdr">
     <span>期权监控</span>
-    <span class='badge badge-roll'>1 需展期</span>
+    <span class='badge badge-roll'>2 需展期</span>
     <span class='badge badge-close'>1 可回购</span>
     
     <span class="spacer"></span>
@@ -1093,7 +1093,7 @@ tr:hover td { background: var(--bg3); }
           <td class="r neg">-371<span style="font-size:11px;opacity:0.75"> (-97.3%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr><tr class="grp-row"><td colspan="12">🇭🇰 香港期权</td></tr>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH261204C340000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">340.00</td>
@@ -1106,15 +1106,15 @@ tr:hover td { background: var(--bg3); }
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.738</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.771</span>
           </td>
-          <td class="r mono">55.7%</td>
-          <td class="r mono">16.5450</td>
-          <td class="r mono" style="color:#ef4444">27.5%</td>
-          <td class="r neg">-21,779<span style="font-size:11px;opacity:0.75"> (-107.1%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
+          <td class="r mono">47.4%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#ef4444">22.6%</td>
+          <td class="r neg">-21,779<span style="font-size:11px;opacity:0.75"> (-94.0%)</span></td>
+          <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'rec-HK-TCH261204C340000')">建议 ↗</button></td>
+        </tr><tr id="rec-HK-TCH261204C340000" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.TCH261230C350000<br>行权价 340.0 → 350.0 | 到期 2026-12-30 (+26天)<br>bid=0.0 ask=50.0 mid=25.0<br>delta=0.564451875 iv=36.08 dte=30<br>净权利金: +25.0</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.KST261204C20500</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -1129,12 +1129,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.631</span>
+            <span class="mono">0.641</span>
           </td>
-          <td class="r mono">75.7%</td>
-          <td class="r mono">0.9800</td>
-          <td class="r mono" style="color:#f59e0b">53.1%</td>
-          <td class="r neg">-11,320<span style="font-size:11px;opacity:0.75"> (-65.8%)</span></td>
+          <td class="r mono">69.2%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">50.0%</td>
+          <td class="r neg">-11,320<span style="font-size:11px;opacity:0.75"> (-55.7%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
         <tr class="opt-row ">
@@ -1180,7 +1180,7 @@ tr:hover td { background: var(--bg3); }
           <td class="r mono" style="color:#ef4444">4.7%</td>
           <td class="r neg">-8,660<span style="font-size:11px;opacity:0.75"> (-189.9%)</span></td>
           <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'rec-HK-ALB261204C82000')">建议 ↗</button></td>
-        </tr><tr id="rec-HK-ALB261204C82000" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.ALB261230C82500<br>行权价 82.0 → 82.5 | 到期 2026-12-30 (+26天)<br>bid=0.0 ask=8.9 mid=4.45<br>delta=0.721180965 iv=48.67 dte=30<br>净权利金: +4.45</div></td></tr>
+        </tr><tr id="rec-HK-ALB261204C82000" style="display:none"><td colspan="12"><div class="tip-box">无正权利金展期选项，建议等待IV上升后再展期</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.BLI270128C90000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -1217,12 +1217,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.602</span>
+            <span class="mono">0.616</span>
           </td>
-          <td class="r mono">101.3%</td>
-          <td class="r mono">3.6500</td>
-          <td class="r mono" style="color:#f59e0b">78.1%</td>
-          <td class="r pos">7,020<span style="font-size:11px;opacity:0.75"> (+18.0%)</span></td>
+          <td class="r mono">51.6%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">62.1%</td>
+          <td class="r pos">7,020<span style="font-size:11px;opacity:0.75"> (+52.6%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
         <tr class="opt-row ">
@@ -1308,7 +1308,7 @@ tr:hover td { background: var(--bg3); }
             <span class="mono">0.416</span>
           </td>
           <td class="r mono">83.3%</td>
-          <td class="r mono">0.2700</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-300<span style="font-size:11px;opacity:0.75"> (-34.7%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
@@ -1327,12 +1327,12 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.467</span>
+            <span class="mono">0.478</span>
           </td>
-          <td class="r mono">19.7%</td>
-          <td class="r mono">2.7900</td>
+          <td class="r mono">24.5%</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neg">-78<span style="font-size:11px;opacity:0.75"> (+12.0%)</span></td>
+          <td class="r neg">-78<span style="font-size:11px;opacity:0.75"> (-12.3%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
         <tr class="opt-row ">
@@ -1449,7 +1449,7 @@ tr:hover td { background: var(--bg3); }
   </table>
 </div>
 
-<div class="footer">Futu Portfolio Monitor — 2026-11-30 05:02:25 — 数据来源: 富途 OpenAPI</div>
+<div class="footer">Futu Portfolio Monitor — 2026-11-30 05:08:06 — 数据来源: 富途 OpenAPI</div>
 
 <script>
 // Toggle a single expandable row (detail panel or rec row)
