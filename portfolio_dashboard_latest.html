@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="90">
-<title>Haoming's Portfolio Monitor — 2026-12-04 12:31:56</title>
+<title>Haoming's Portfolio Monitor — 2026-12-04 12:37:40</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -128,13 +128,13 @@ tr:hover td { background: var(--bg3); }
 
 <div class="header">
   <h1>Haoming's Portfolio <span>Monitor</span></h1>
-  <span class="run-time">更新时间: 2026-12-04 12:31:56 | USD/HKD 7.8345 | <span id="live-clock"></span></span>
+  <span class="run-time">更新时间: 2026-12-04 12:37:40 | USD/HKD 7.8345 | <span id="live-clock"></span></span>
 </div>
 
 
 <div class="alert-bar">
   <span>⚡ 需要操作：</span>
-  <span><strong>1</strong> 个期权需要展期</span>
+  <span><strong>2</strong> 个期权需要展期</span>
   
 </div>
 
@@ -147,12 +147,12 @@ tr:hover td { background: var(--bg3); }
 <div id="metrics-block" class="metrics">
   <div class="mcard">
     <div class="label">净资产</div>
-    <div class="value">792,748</div>
+    <div class="value">792,834</div>
     <div class="sub">HKD</div>
   </div>
   <div class="mcard">
     <div class="label">总持仓市值</div>
-    <div class="value">2,579,062</div>
+    <div class="value">2,579,148</div>
     <div class="sub">HKD（多空绝对值）</div>
   </div>
   <div class="mcard">
@@ -162,8 +162,8 @@ tr:hover td { background: var(--bg3); }
   </div>
   <div class="mcard">
     <div class="label">USD 持仓</div>
-    <div class="value">20,342</div>
-    <div class="sub">今日: <span class="neg">-710</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="neg">-710</span>，期权: <span class="pos">+0</span>）</span></div>
+    <div class="value">20,353</div>
+    <div class="sub">今日: <span class="neg">-732</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="neg">-732</span>，期权: <span class="pos">+0</span>）</span></div>
   </div>
   <div class="mcard">
     <div class="label">融资余额</div>
@@ -322,7 +322,7 @@ tr:hover td { background: var(--bg3); }
                   <th class="r">未实现盈亏</th><th>状态 / 建议</th>
                 </tr></thead>
                 <tbody>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.KST261204C20500</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">20.50</td>
@@ -335,15 +335,15 @@ tr:hover td { background: var(--bg3); }
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#60a5fa"></span>
-            <span class="mono">0.000</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.624</span>
           </td>
-          <td class="r mono">0.0%</td>
+          <td class="r mono">509.8%</td>
           <td class="r mono">0.8000</td>
           <td class="r mono" style="color:#f59e0b">51.3%</td>
           <td class="r neg">-17,620<span style="font-size:11px;opacity:0.75"> (-94.6%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
+          <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'detail-rec-HK-KST261204C20500')">建议 ↗</button></td>
+        </tr><tr id="detail-rec-HK-KST261204C20500" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.KST270128C21000<br>行权价 20.5 → 21.0 | 到期 2027-01-28 (+55天)<br>bid=0.0 ask=5.0 mid=2.5<br>delta=0.557342392 iv=49.654 dte=55<br>净权利金: +1.7</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.KST261211C21000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -358,9 +358,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.535</span>
+            <span class="mono">0.534</span>
           </td>
-          <td class="r mono">52.4%</td>
+          <td class="r mono">56.3%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">91.4%</td>
           <td class="r neg">-150<span style="font-size:11px;opacity:0.75"> (-75.0%)</span></td>
@@ -535,9 +535,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.611</span>
+            <span class="mono">0.610</span>
           </td>
-          <td class="r mono">46.6%</td>
+          <td class="r mono">47.8%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#f59e0b">69.2%</td>
           <td class="r neg">-1,248<span style="font-size:11px;opacity:0.75"> (-14.1%)</span></td>
@@ -734,9 +734,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.497</span>
+            <span class="mono">0.501</span>
           </td>
-          <td class="r mono">48.9%</td>
+          <td class="r mono">50.9%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">1,350<span style="font-size:11px;opacity:0.75"> (+23.8%)</span></td>
@@ -783,9 +783,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.292</span>
+            <span class="mono">0.335</span>
           </td>
-          <td class="r mono">55.6%</td>
+          <td class="r mono">68.9%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-402<span style="font-size:11px;opacity:0.75"> (-34.6%)</span></td>
@@ -842,9 +842,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.364</span>
+            <span class="mono">0.369</span>
           </td>
-          <td class="r mono">23.2%</td>
+          <td class="r mono">24.1%</td>
           <td class="r mono">1.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">10<span style="font-size:11px;opacity:0.75"> (+4.3%)</span></td>
@@ -955,9 +955,9 @@ tr:hover td { background: var(--bg3); }
           <td class="r">1,100</td>
           <td class="r mono">19.06</td>
           <td class="r mono">11.93</td>
-          <td class="r neg">-8,359</td>
-          <td class="r neg">-39.0%</td>
-          <td class="r mono">12,606</td>
+          <td class="r neg">-8,381</td>
+          <td class="r neg">-39.1%</td>
+          <td class="r mono">12,584</td>
           <td style="white-space:nowrap"><span class="badge badge-hold">Call ×11</span></td>
           <td style="white-space:nowrap"><span class="badge badge-noput">未覆盖</span></td>
           <td><button class="tip-btn" onclick="toggleDetail(this,'detail-US-TSLL')">详情 ↗</button></td>
@@ -1067,7 +1067,7 @@ tr:hover td { background: var(--bg3); }
 <div class="panel">
   <div class="panel-hdr">
     <span>期权监控</span>
-    <span class='badge badge-roll'>1 需展期</span>
+    <span class='badge badge-roll'>2 需展期</span>
     
     
     <span class="spacer"></span>
@@ -1137,7 +1137,7 @@ tr:hover td { background: var(--bg3); }
           <td class="r pos">17,545<span style="font-size:11px;opacity:0.75"> (+41.6%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.KST261204C20500</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">20.50</td>
@@ -1150,15 +1150,15 @@ tr:hover td { background: var(--bg3); }
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#60a5fa"></span>
-            <span class="mono">0.000</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.624</span>
           </td>
-          <td class="r mono">0.0%</td>
+          <td class="r mono">509.8%</td>
           <td class="r mono">0.8000</td>
           <td class="r mono" style="color:#f59e0b">51.3%</td>
           <td class="r neg">-17,620<span style="font-size:11px;opacity:0.75"> (-94.6%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
+          <td><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'rec-HK-KST261204C20500')">建议 ↗</button></td>
+        </tr><tr id="rec-HK-KST261204C20500" style="display:none"><td colspan="12"><div class="tip-box">展期建议: HK.KST270128C21000<br>行权价 20.5 → 21.0 | 到期 2027-01-28 (+55天)<br>bid=0.0 ask=5.0 mid=2.5<br>delta=0.557342392 iv=49.654 dte=55<br>净权利金: +1.7</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.KST261211C21000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -1173,9 +1173,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.535</span>
+            <span class="mono">0.534</span>
           </td>
-          <td class="r mono">52.4%</td>
+          <td class="r mono">56.3%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">91.4%</td>
           <td class="r neg">-150<span style="font-size:11px;opacity:0.75"> (-75.0%)</span></td>
@@ -1239,9 +1239,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.611</span>
+            <span class="mono">0.610</span>
           </td>
-          <td class="r mono">46.6%</td>
+          <td class="r mono">47.8%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#f59e0b">69.2%</td>
           <td class="r neg">-1,248<span style="font-size:11px;opacity:0.75"> (-14.1%)</span></td>
@@ -1327,9 +1327,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.497</span>
+            <span class="mono">0.501</span>
           </td>
-          <td class="r mono">48.9%</td>
+          <td class="r mono">50.9%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">1,350<span style="font-size:11px;opacity:0.75"> (+23.8%)</span></td>
@@ -1349,9 +1349,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.292</span>
+            <span class="mono">0.335</span>
           </td>
-          <td class="r mono">55.6%</td>
+          <td class="r mono">68.9%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-402<span style="font-size:11px;opacity:0.75"> (-34.6%)</span></td>
@@ -1371,9 +1371,9 @@ tr:hover td { background: var(--bg3); }
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.364</span>
+            <span class="mono">0.369</span>
           </td>
-          <td class="r mono">23.2%</td>
+          <td class="r mono">24.1%</td>
           <td class="r mono">1.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">10<span style="font-size:11px;opacity:0.75"> (+4.3%)</span></td>
@@ -1559,7 +1559,7 @@ tr:hover td { background: var(--bg3); }
   </table>
 </div>
 
-<div class="footer">Futu Portfolio Monitor — 2026-12-04 12:31:56 — 数据来源: 富途 OpenAPI</div>
+<div class="footer">Futu Portfolio Monitor — 2026-12-04 12:37:40 — 数据来源: 富途 OpenAPI</div>
 
 <script>
 // Toggle a single expandable row (detail panel or rec row)
