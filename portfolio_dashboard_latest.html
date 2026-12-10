@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="90">
-<title>Haoming's Portfolio Monitor — 2026-12-10 21:30:14</title>
+<title>Haoming's Portfolio Monitor — 2026-12-10 21:36:20</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -128,7 +128,7 @@ tr:hover td { background: var(--bg3); }
 
 <div class="header">
   <h1>Haoming's Portfolio <span>Monitor</span></h1>
-  <span class="run-time">更新时间: 2026-12-10 21:30:14 | USD/HKD 7.8328 | <span id="live-clock"></span></span>
+  <span class="run-time">更新时间: 2026-12-10 21:36:20 | USD/HKD 7.7800 | <span id="live-clock"></span></span>
 </div>
 
 
@@ -147,35 +147,35 @@ tr:hover td { background: var(--bg3); }
 <div id="metrics-block" class="metrics">
   <div class="mcard">
     <div class="label">净资产</div>
-    <div class="value">850,612</div>
+    <div class="value">—</div>
     <div class="sub">HKD</div>
   </div>
   <div class="mcard">
     <div class="label">总持仓市值</div>
-    <div class="value">2,621,938</div>
+    <div class="value">—</div>
     <div class="sub">HKD（多空绝对值）</div>
   </div>
   <div class="mcard">
     <div class="label">HKD 持仓</div>
-    <div class="value">2,485,936</div>
+    <div class="value">—</div>
     <div class="sub">今日: <span class="pos">+16,174</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="pos">+27,486</span>，期权: <span class="neg">-11,312</span>）</span></div>
   </div>
   <div class="mcard">
     <div class="label">USD 持仓</div>
-    <div class="value">17,363</div>
-    <div class="sub">今日: <span class="pos">+91</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="pos">+91</span>，期权: <span class="pos">+0</span>）</span></div>
+    <div class="value">—</div>
+    <div class="sub">今日: <span class="neg">-10</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="neg">-10</span>，期权: <span class="pos">+0</span>）</span></div>
   </div>
   <div class="mcard">
     <div class="label">融资余额</div>
-    <div class="value neg">-1,771,333</div>
-    <div class="sub">HKD: -1,531,275 | USD: -30,648</div>
+    <div class="value neg">—</div>
+    <div class="sub">HKD: — | USD: —</div>
   </div>
   <div class="mcard accent">
     <div class="label">杠杆倍数</div>
-    <div class="value" style="color:#ef4444">3.34×</div>
+    <div class="value" style="color:#22c55e">—×</div>
     <div class="lev-bar-wrap">
       <div class="lev-track">
-        <div class="lev-fill" style="width:66.8%;background:#ef4444"></div>
+        <div class="lev-fill" style="width:0.0%;background:#22c55e"></div>
       </div>
       <div class="lev-markers"><span>0×</span><span>警戒 2.0×</span><span>5×</span></div>
     </div>
@@ -223,9 +223,9 @@ tr:hover td { background: var(--bg3); }
           <td class="r">100</td>
           <td class="r mono">181.10</td>
           <td class="r mono">93.48</td>
-          <td class="r neg">-8,869</td>
-          <td class="r neg">-48.2%</td>
-          <td class="r mono">9,241</td>
+          <td class="r neg">-8,849</td>
+          <td class="r neg">-48.1%</td>
+          <td class="r mono">9,261</td>
           <td style="white-space:nowrap"><span class="badge badge-hold">Call ×1</span></td>
           <td style="white-space:nowrap"><span class="badge badge-noput">未覆盖</span></td>
           <td><button class="tip-btn" onclick="toggleDetail(this,'detail-US-FUTU')">详情 ↗</button></td>
@@ -282,9 +282,9 @@ tr:hover td { background: var(--bg3); }
           <td class="r">1,100</td>
           <td class="r mono">19.06</td>
           <td class="r mono">7.92</td>
-          <td class="r neg">-12,055</td>
-          <td class="r neg">-56.9%</td>
-          <td class="r mono">8,910</td>
+          <td class="r neg">-12,176</td>
+          <td class="r neg">-57.4%</td>
+          <td class="r mono">8,789</td>
           <td style="white-space:nowrap"><span class="badge badge-hold">Call ×11</span></td>
           <td style="white-space:nowrap"><span class="badge badge-noput">未覆盖</span></td>
           <td><button class="tip-btn" onclick="toggleDetail(this,'detail-US-TSLL')">详情 ↗</button></td>
@@ -320,8 +320,8 @@ tr:hover td { background: var(--bg3); }
           <td class="r mono">0.0150</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">181<span style="font-size:11px;opacity:0.75"> (+91.7%)</span></td>
-          <td><span class="badge badge-close">CLOSE</span> <button class="tip-btn" onclick="toggleDetail(this,'detail-rec-US-TSLL261211C9500')">建议 ↗</button></td>
-        </tr><tr id="detail-rec-US-TSLL261211C9500" style="display:none"><td colspan="12"><div class="tip-box">🔵 末日期权，旧仓等待到期<br>建议到期后单腿开仓: US.TSLL261218C9000<br>strike=9.0 到期=2026-12-18 (+8天)<br>bid=0.19 ask=0.22 mid=0.205<br>delta=0.263832851 theta=-0.028012642 iv=116.668</div></td></tr></tbody>
+          <td><span class="badge badge-close">CLOSE</span> </td>
+        </tr></tbody>
               </table>
             </div>
           </td>
@@ -1179,8 +1179,8 @@ tr:hover td { background: var(--bg3); }
           <td class="r mono">0.0150</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">181<span style="font-size:11px;opacity:0.75"> (+91.7%)</span></td>
-          <td><span class="badge badge-close">CLOSE</span> <button class="tip-btn" onclick="toggleDetail(this,'rec-US-TSLL261211C9500')">建议 ↗</button></td>
-        </tr><tr id="rec-US-TSLL261211C9500" style="display:none"><td colspan="12"><div class="tip-box">🔵 末日期权，旧仓等待到期<br>建议到期后单腿开仓: US.TSLL261218C9000<br>strike=9.0 到期=2026-12-18 (+8天)<br>bid=0.19 ask=0.22 mid=0.205<br>delta=0.263832851 theta=-0.028012642 iv=116.668</div></td></tr><tr class="grp-row"><td colspan="12">🇭🇰 香港期权</td></tr>
+          <td><span class="badge badge-close">CLOSE</span> </td>
+        </tr><tr class="grp-row"><td colspan="12">🇭🇰 香港期权</td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH261218C350000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -1532,166 +1532,12 @@ tr:hover td { background: var(--bg3); }
           <td class="r mono" style="color:#ef4444">9.1%</td>
           <td class="r pos">736<span style="font-size:11px;opacity:0.75"> (+5.4%)</span></td>
           <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr><tr class="grp-row"><td colspan="12">🇨🇳 A股期权</td></tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2612M01600</code></td>
-          <td><span class="cp-tag cp-call">CALL</span></td>
-          <td class="r mono">1.600</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2026-12-23</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:28.888888888888886%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">13d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.230</span>
-          </td>
-          <td class="r mono">49.5%</td>
-          <td class="r mono">0.0146</td>
-          <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">2,280<span style="font-size:11px;opacity:0.75"> (+20.7%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2612M01600</code></td>
-          <td><span class="cp-tag cp-call">CALL</span></td>
-          <td class="r mono">1.600</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2026-12-23</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:28.888888888888886%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">13d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.230</span>
-          </td>
-          <td class="r mono">49.5%</td>
-          <td class="r mono">0.0146</td>
-          <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neutral">—<span style="font-size:11px;opacity:0.75"> (+65.6%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2701M01350</code></td>
-          <td><span class="cp-tag cp-call">CALL</span></td>
-          <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2027-01-27</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:100%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">48d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.708</span>
-          </td>
-          <td class="r mono">39.9%</td>
-          <td class="r mono">0.1599</td>
-          <td class="r mono" style="color:#ef4444">25.0%</td>
-          <td class="r neg">-17,344<span style="font-size:11px;opacity:0.75"> (-210.5%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2701M01450</code></td>
-          <td><span class="cp-tag cp-call">CALL</span></td>
-          <td class="r mono">1.450</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2027-01-27</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:100%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">48d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.577</span>
-          </td>
-          <td class="r mono">42.8%</td>
-          <td class="r mono">0.1043</td>
-          <td class="r mono" style="color:#60a5fa">80.8%</td>
-          <td class="r pos">160<span style="font-size:11px;opacity:0.75"> (+1.5%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000P2612M01350</code></td>
-          <td><span class="cp-tag cp-put">PUT</span></td>
-          <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2026-12-23</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:28.888888888888886%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">13d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">-0.190</span>
-          </td>
-          <td class="r mono">58.5%</td>
-          <td class="r mono">0.0192</td>
-          <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neg">-1,860<span style="font-size:11px;opacity:0.75"> (-19.3%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000P2612M01350</code></td>
-          <td><span class="cp-tag cp-put">PUT</span></td>
-          <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2026-12-23</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:28.888888888888886%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">13d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">-0.190</span>
-          </td>
-          <td class="r mono">58.5%</td>
-          <td class="r mono">0.0192</td>
-          <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neutral">—<span style="font-size:11px;opacity:0.75"> (+59.8%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
-        </tr>
-        <tr class="opt-row ">
-          <td><span class="market-flag">🇨🇳</span> <code>CN.588000P2701M01350</code></td>
-          <td><span class="cp-tag cp-put">PUT</span></td>
-          <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.470</td>
-          <td>2027-01-27</td>
-          <td>
-            <div class="dte-wrap">
-              <div class="dte-track"><div class="dte-fill" style="width:100%;background:#22c55e"></div></div>
-              <span class="dte-num" style="color:#22c55e">48d</span>
-            </div>
-          </td>
-          <td class="r">
-            <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">-0.292</span>
-          </td>
-          <td class="r mono">57.0%</td>
-          <td class="r mono">0.0631</td>
-          <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neg">-580<span style="font-size:11px;opacity:0.75"> (-10.1%)</span></td>
-          <td><span class="badge badge-hold">HOLD</span> </td>
         </tr>
     </tbody>
   </table>
 </div>
 
-<div class="footer">Futu Portfolio Monitor — 2026-12-10 21:30:14 — 数据来源: 富途 OpenAPI</div>
+<div class="footer">Futu Portfolio Monitor — 2026-12-10 21:36:20 — 数据来源: 富途 OpenAPI</div>
 
 <script>
 // Toggle a single expandable row (detail panel or rec row)
