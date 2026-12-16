@@ -296,6 +296,91 @@ body {
 @keyframes fadeIn { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:translateY(0); } }
 .mcard   { animation: fadeIn 0.35s ease both; }
 .opt-card { animation: fadeIn 0.3s ease both; }
+
+/* ── widescreen portfolio dashboard ── */
+body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: flex; flex-direction: column; overflow: hidden; padding: 18px 24px; }
+.header { flex: 0 0 auto; }
+.dashboard-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; width: 100%; flex: 1 1 auto; min-height: 0; }
+.left-column { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 12px; min-height: 0; }
+.account-panel { min-height: 0; }
+.account-panel .section-label { margin-bottom: 8px; }
+.account-panel .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 0; }
+.account-panel .mcard { padding: 10px 12px; }
+.account-panel .mcard .value { font-size: 17px; }
+.scroll-panel { min-width: 0; min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--border2) var(--bg2); }
+.stock-panel, .option-panel { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); min-width: 0; }
+.stock-panel { overflow-x: hidden; }
+.stock-panel .panel, .option-panel .panel { margin: 0; border: 0; border-radius: 0; overflow: visible; }
+.stock-panel > .section-label, .option-panel > .section-label { position: sticky; top: 0; z-index: 5; background: var(--bg2); padding: 12px 18px 8px; margin: 0; border-bottom: 1px solid var(--border); }
+.stock-panel .panel-hdr, .option-panel .panel-hdr { position: sticky; top: 35px; z-index: 4; background: var(--bg2); padding: 10px 12px; gap: 7px; font-size: 12px; }
+.stock-panel table, .option-panel table { width: 100%; max-width: 100%; min-width: 0; table-layout: fixed; font-size: 10px; }
+.stock-panel th, .option-panel th, .stock-panel td, .option-panel td { padding-left: 6px; padding-right: 6px; }
+.stock-panel > .panel > table { width: calc(100% - 20px); max-width: calc(100% - 20px); margin-left: 10px; }
+.stock-panel > .panel > table td:first-child { overflow: visible; }
+.stock-panel > .panel > table th:nth-child(5), .stock-panel > .panel > table td:nth-child(5),
+.stock-panel > .panel > table th:nth-child(6), .stock-panel > .panel > table td:nth-child(6) { display: none; }
+.stock-panel th:nth-child(1) { width: 22%; }
+.stock-panel th:nth-child(2) { width: 10%; }
+.stock-panel th:nth-child(3) { width: 10%; }
+.stock-panel th:nth-child(4) { width: 10%; }
+.stock-panel th:nth-child(5), .stock-panel th:nth-child(6) { width: 0; }
+.stock-panel th:nth-child(7), .stock-panel th:nth-child(8), .stock-panel th:nth-child(9), .stock-panel th:nth-child(10) { width: 12%; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(2) { font-size: 14px; font-weight: 700; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(3),
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(4),
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(7) { font-size: 12px; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:first-child > div[style*="padding-bottom:14px"] { padding-bottom: 0 !important; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(10) { padding-left: 2px; padding-right: 2px; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(10) .tip-btn { margin-left: 0; white-space: nowrap; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(8),
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(9) { white-space: normal; }
+.stock-panel > .panel > table > tbody > tr:not(.grp-row):not([id^="detail-"]) > td:nth-child(10) { overflow: visible; }
+.stock-panel td { overflow: hidden; text-overflow: ellipsis; }
+.stock-panel > .panel > table > tbody > tr[id^="detail-"] > td { overflow: visible; text-overflow: clip; }
+.stock-panel .detail-panel { padding: 0 3px; overflow: visible; }
+.stock-panel .detail-table { width: 100%; max-width: 100%; min-width: 0; table-layout: fixed; font-size: 10px; }
+.stock-panel .detail-table th, .stock-panel .detail-table td { padding: 5px 3px; white-space: normal; overflow-wrap: anywhere; line-height: 1.25; font-size: 10px; }
+.stock-panel .detail-table th { position: static; top: auto; z-index: auto; font-size: 9px; letter-spacing: -0.03em; }
+.stock-panel .detail-table th:nth-child(1) { width: 15%; }
+.stock-panel .detail-table th:nth-child(2) { width: 5%; }
+.stock-panel .detail-table th:nth-child(3), .stock-panel .detail-table th:nth-child(4) { width: 7%; }
+.stock-panel .detail-table th:nth-child(5) { width: 9%; }
+.stock-panel .detail-table th:nth-child(6) { width: 5%; }
+.stock-panel .detail-table th:nth-child(7), .stock-panel .detail-table th:nth-child(8), .stock-panel .detail-table th:nth-child(9), .stock-panel .detail-table th:nth-child(10) { width: 7%; }
+.stock-panel .detail-table th:nth-child(11) { width: 10%; }
+.stock-panel .detail-table th:nth-child(12) { width: 14%; }
+.stock-panel .detail-table td:nth-child(11), .stock-panel .detail-table td:nth-child(12) { overflow: visible; text-overflow: clip; }
+.stock-panel .detail-table .badge { padding: 1px 4px; font-size: 9px; }
+.stock-panel .detail-table .dte-track { width: 24px; }
+.stock-panel .detail-table .dte-wrap { gap: 2px; }
+.option-panel th:nth-child(1) { width: 17%; }
+.option-panel th:nth-child(2) { width: 6%; }
+.option-panel th:nth-child(3) { width: 8%; }
+.option-panel th:nth-child(4) { width: 9%; padding-right: 12px; }
+.option-panel th:nth-child(5) { width: 9%; padding-left: 12px; }
+.option-panel th:nth-child(6) { width: 7%; }
+.option-panel th:nth-child(7) { width: 8%; }
+.option-panel th:nth-child(8) { width: 7%; }
+.option-panel th:nth-child(9) { width: 8%; }
+.option-panel th:nth-child(10) { width: 7%; }
+.option-panel th:nth-child(11) { width: 9%; }
+.option-panel th:nth-child(12) { width: 5%; }
+.option-panel td:nth-child(4) { padding-right: 12px; }
+.option-panel td:nth-child(5) { padding-left: 12px; }
+.option-panel > .panel > table > tbody > tr:not(.grp-row) > td { font-size: 12px; }
+.option-panel > .panel > table > tbody > tr:not(.grp-row) > td code { font-size: 13px; font-weight: 700; }
+.option-panel > .panel > table > tbody > tr:not(.grp-row) > td .badge,
+.option-panel > .panel > table > tbody > tr:not(.grp-row) > td .cp-tag { font-size: 11px; }
+.footer { display: none; }
+@media (max-width: 900px) {
+  body { height: auto; min-height: 100vh; overflow: auto; padding: 14px; }
+  .dashboard-layout { display: flex; flex-direction: column; min-height: auto; }
+  .left-column { display: contents; }
+  .account-panel { order: 0; }
+  .option-panel { order: 1; height: 55vh; }
+  .stock-panel { order: 2; height: 40vh; }
+  .scroll-panel { min-height: 280px; }
+}
 </style>
 </head>
 <body>
@@ -304,8 +389,8 @@ body {
   <h1>Haoming's <span>Portfolio</span></h1>
   <div class="header-right">
     <div class="run-time">
-      <span>2026-12-16 13:16:52</span>
-      <span>USD/HKD 7.8321</span>
+      <span>2026-12-16 13:22:08</span>
+      <span>USD/HKD 7.8391</span>
       <span id="live-clock"></span>
     </div>
   </div>
@@ -322,42 +407,42 @@ body {
   <div class="metrics">
     <div class="mcard">
       <div class="label">净资产</div>
-      <div class="value">857,571</div>
+      <div class="value">860,917</div>
       <div class="sub">HKD</div>
     </div>
     <div class="mcard">
       <div class="label">总持仓市值</div>
-      <div class="value">2,312,582</div>
+      <div class="value">2,316,054</div>
       <div class="sub">HKD (多空绝对值)</div>
     </div>
     <div class="mcard">
       <div class="label">HKD 持仓</div>
-      <div class="value">2,172,809</div>
-      <div class="sub">今日 <span class="neg">-19,622</span></div>
+      <div class="value">2,175,811</div>
+      <div class="sub">今日 <span class="neg">-17,936</span></div>
       <div class="pl-split">
-        <span>股票 <span class="neg">-39,166</span></span>
-        <span>期权 <span class="pos">+19,545</span></span>
+        <span>股票 <span class="neg">-35,898</span></span>
+        <span>期权 <span class="pos">+17,962</span></span>
       </div>
     </div>
     <div class="mcard">
       <div class="label">USD 持仓</div>
-      <div class="value">17,846</div>
-      <div class="sub">今日 <span class="pos">+259</span></div>
+      <div class="value">17,890</div>
+      <div class="sub">今日 <span class="pos">+303</span></div>
       <div class="pl-split">
-        <span>股票 <span class="pos">+259</span></span>
+        <span>股票 <span class="pos">+303</span></span>
         <span>期权 <span class="pos">+0</span></span>
       </div>
     </div>
     <div class="mcard">
       <div class="label">融资余额</div>
-      <div class="value neg">-1,454,995</div>
+      <div class="value neg">-1,455,208</div>
       <div class="sub">HKD: -1,217,048 | USD: -30,381</div>
     </div>
     <div class="mcard accent">
       <div class="label">杠杆倍数</div>
-      <div class="value" style="color:#ef4444">3.64×</div>
+      <div class="value" style="color:#ef4444">3.63×</div>
       <div class="lev-bar-wrap">
-        <div class="lev-track"><div class="lev-fill" style="width:72.7%;background:#ef4444"></div></div>
+        <div class="lev-track"><div class="lev-fill" style="width:72.6%;background:#ef4444"></div></div>
         <div class="lev-markers"><span>0×</span><span>警戒 2×</span><span>5×</span></div>
       </div>
     </div>
@@ -386,7 +471,7 @@ body {
           </div>
           <div class="card-sub mono">HK.TCH261218C350000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">350.00 / 342.40</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">350.00 / 342.80</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -394,7 +479,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:4.444444444444445%;background:#ef4444"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.242</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.253</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -411,7 +496,7 @@ body {
           </div>
           <div class="card-sub mono">HK.TCH261230C350000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">350.00 / 342.40</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">350.00 / 342.80</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -419,7 +504,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:31.11111111111111%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.362</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.370</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -436,7 +521,7 @@ body {
           </div>
           <div class="card-sub mono">HK.KST261218C21000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">21.00 / 21.04</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">21.00 / 21.08</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -444,8 +529,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:4.444444444444445%;background:#ef4444"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.538</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">89.5%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.556</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">80.5%</span></div>
           </div>
           
           
@@ -469,8 +554,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:31.11111111111111%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.789</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">17.1%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.720</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">28.4%</span></div>
           </div>
           
           
@@ -486,7 +571,7 @@ body {
           </div>
           <div class="card-sub mono">HK.ALB261230C85000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">85.00 / 81.75</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">85.00 / 81.95</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -494,7 +579,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:31.11111111111111%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.321</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.333</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -519,7 +604,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:95.55555555555556%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.780</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.776</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">21.8%</span></div>
           </div>
           
@@ -536,7 +621,7 @@ body {
           </div>
           <div class="card-sub mono">HK.MIU261218C25000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">25.00 / 24.72</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">25.00 / 24.76</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -544,7 +629,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:4.444444444444445%;background:#ef4444"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.412</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.418</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -561,7 +646,7 @@ body {
           </div>
           <div class="card-sub mono">HK.MIU261230C26000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">26.00 / 24.72</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">26.00 / 24.76</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -569,7 +654,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:31.11111111111111%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.284</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.287</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -619,7 +704,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:100%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.502</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.503</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -636,7 +721,7 @@ body {
           </div>
           <div class="card-sub mono">HK.PEN261224C35500</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">35.50 / 34.86</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">35.50 / 34.90</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -644,7 +729,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:17.77777777777778%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.427</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.430</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -661,7 +746,7 @@ body {
           </div>
           <div class="card-sub mono">HK.PEN270128C34000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">34.00 / 34.86</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">34.00 / 34.90</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -669,8 +754,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:95.55555555555556%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.604</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#f59e0b">71.2%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.605</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#f59e0b">69.9%</span></div>
           </div>
           
           
@@ -686,7 +771,7 @@ body {
           </div>
           <div class="card-sub mono">HK.PEN270629P75000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">75.00 / 34.86</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">75.00 / 34.90</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -694,8 +779,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:100%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#ef4444"></span><span class="mono">-0.948</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">0.1%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#ef4444"></span><span class="mono">-0.942</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">0.2%</span></div>
           </div>
           
           
@@ -711,7 +796,7 @@ body {
           </div>
           <div class="card-sub mono">HK.POP270128C140000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">140.00 / 135.30</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">140.00 / 135.40</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -719,7 +804,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:95.55555555555556%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.372</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.363</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -736,7 +821,7 @@ body {
           </div>
           <div class="card-sub mono">HK.POP270929P192500</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">192.50 / 135.30</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">192.50 / 135.40</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -744,8 +829,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:100%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">-0.691</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">10.6%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">-0.697</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">10.7%</span></div>
           </div>
           
           
@@ -811,7 +896,7 @@ body {
           </div>
           <div class="card-sub mono">CN.588000C2612M01550</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.550 / 1.435</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.550 / 1.429</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -819,7 +904,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:15.555555555555555%;background:#f59e0b"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.172</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.161</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -836,7 +921,7 @@ body {
           </div>
           <div class="card-sub mono">CN.588000C2701M01350</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.435</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.429</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -844,8 +929,8 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:93.33333333333333%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.670</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">35.8%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#f59e0b"></span><span class="mono">0.664</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">38.9%</span></div>
           </div>
           
           
@@ -861,7 +946,7 @@ body {
           </div>
           <div class="card-sub mono">CN.588000C2701M01450</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.450 / 1.435</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.450 / 1.429</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -869,7 +954,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:93.33333333333333%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.526</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">0.518</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -886,7 +971,7 @@ body {
           </div>
           <div class="card-sub mono">CN.588000P2612M01350</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.435</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.429</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -894,7 +979,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:15.555555555555555%;background:#f59e0b"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">-0.201</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">-0.214</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -911,7 +996,7 @@ body {
           </div>
           <div class="card-sub mono">CN.588000P2701M01350</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.435</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">1.350 / 1.429</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -919,7 +1004,7 @@ body {
                 <span class="dte-track"><span class="dte-fill" style="width:93.33333333333333%;background:#22c55e"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">-0.330</span></span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#22c55e"></span><span class="mono">-0.336</span></span></div>
             <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#60a5fa">100.0%</span></div>
           </div>
           
@@ -927,7 +1012,7 @@ body {
         </div>
 </div>
 
-<div class="footer">Futu Monitor · 2026-12-16 13:16:52 · 富途 OpenAPI</div>
+<div class="footer">Futu Monitor · 2026-12-16 13:22:08 · 富途 OpenAPI</div>
 
 <script>
 function toggleSection(btn, id) {
