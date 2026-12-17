@@ -390,8 +390,8 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
   <h1>Haoming's <span>Portfolio</span></h1>
   <div class="header-right">
     <div class="run-time">
-      <span>2026-12-17 23:06:27</span>
-      <span>USD/HKD 7.8348</span>
+      <span>2026-12-17 23:12:19</span>
+      <span>USD/HKD 7.8356</span>
       <span id="live-clock"></span>
     </div>
   </div>
@@ -399,7 +399,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 
 <div class="alert-bar">
           <span>⚡ 需要操作：</span>
-          <span><strong>2</strong> 个展期</span>
+          <span><strong>3</strong> 个展期</span>
           
         </div>
 
@@ -412,12 +412,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
   <div class="metrics">
     <div class="mcard">
       <div class="label">净资产</div>
-      <div class="value">866,852</div>
+      <div class="value">866,769</div>
       <div class="sub">HKD</div>
     </div>
     <div class="mcard">
       <div class="label">总持仓市值</div>
-      <div class="value">2,320,608</div>
+      <div class="value">2,320,454</div>
       <div class="sub">HKD (多空绝对值)</div>
     </div>
     <div class="mcard">
@@ -431,21 +431,21 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
     </div>
     <div class="mcard">
       <div class="label">USD 持仓</div>
-      <div class="value">18,063</div>
-      <div class="sub">今日 <span class="pos">+489</span></div>
+      <div class="value">18,041</div>
+      <div class="sub">今日 <span class="pos">+493</span></div>
       <div class="pl-split">
-        <span>股票 <span class="pos">+1,033</span></span>
-        <span>期权 <span class="neg">-544</span></span>
+        <span>股票 <span class="pos">+1,112</span></span>
+        <span>期权 <span class="neg">-618</span></span>
       </div>
     </div>
     <div class="mcard">
       <div class="label">融资余额</div>
-      <div class="value neg">-1,453,788</div>
+      <div class="value neg">-1,453,811</div>
       <div class="sub">HKD: -1,215,759 | USD: -30,381</div>
     </div>
     <div class="mcard accent">
       <div class="label">杠杆倍数</div>
-      <div class="value" style="color:#ef4444">3.59×</div>
+      <div class="value" style="color:#ef4444">3.60×</div>
       <div class="lev-bar-wrap">
         <div class="lev-track"><div class="lev-fill" style="width:71.9%;background:#ef4444"></div></div>
         <div class="lev-markers"><span>0×</span><span>警戒 2×</span><span>5×</span></div>
@@ -458,25 +458,25 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 <div class="section-label" style="margin-top:4px;">
   <span>期权持仓</span>
   <div style="display:flex;align-items:center;gap:8px">
-    <span class='badge badge-roll'>2 展期</span>
+    <span class='badge badge-roll'>3 展期</span>
     
     
   </div>
 </div>
 <div id="opts-block">
   <div class="mkt-divider">🇺🇸 美股期权</div>
-        <div class="opt-card">
+        <div class="opt-card card-alert">
           <div class="card-top">
             <div class="card-title">
               <span class="flag">🇺🇸</span>
               <span class="und">TSLL</span>
               <span class="cp-tag cp-call">CALL</span>
             </div>
-            <span class="badge badge-hold">HOLD</span>
+            <span class="badge badge-roll">ROLL</span>
           </div>
           <div class="card-sub mono">US.TSLL261218C8500</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">8.50 / 9.26</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">8.50 / 9.28</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -484,11 +484,19 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
                 <span class="dte-track"><span class="dte-fill" style="width:2.2222222222222223%;background:#ef4444"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#60a5fa"></span><span class="mono">0.000</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">3.8%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#ef4444"></span><span class="mono">0.868</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">3.7%</span></div>
           </div>
-          
-          
+          <div class="card-bottom" style="justify-content:flex-end"><button class="rec-btn" onclick="toggleRec(this,'rec-US-TSLL261218C8500')">建议 ↗</button></div>
+          <div class="rec-box" id="rec-US-TSLL261218C8500" style="display:none">
+              <div class="rec-title">展期建议</div>
+              <div class="rec-row"><span>目标</span><span class="mono">US.TSLL270108C9000</span></div>
+              <div class="rec-row"><span>行权价</span><span>8.5 → 9.0</span></div>
+              <div class="rec-row"><span>到期</span><span>2027-01-08 (+21天)</span></div>
+              <div class="rec-row"><span>Bid/Ask</span><span>0.83 / 1.0</span></div>
+              <div class="rec-row"><span>Delta/IV/DTE</span><span>0.596793027 / 86.343 / 22天</span></div>
+              <div class="rec-row rec-credit"><span>净权利金</span><span class="pos">+0.115</span></div>
+            </div>
         </div>
         <div class="opt-card card-alert">
           <div class="card-top">
@@ -501,7 +509,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </div>
           <div class="card-sub mono">US.FUTU261218C88000</div>
           <div class="card-grid">
-            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">88.00 / 89.61</span></div>
+            <div class="kv"><span class="k">行权价/正股价</span><span class="v mono">88.00 / 90.29</span></div>
             <div class="kv">
               <span class="k">DTE</span>
               <span class="v">
@@ -509,8 +517,8 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
                 <span class="dte-track"><span class="dte-fill" style="width:2.2222222222222223%;background:#ef4444"></span></span>
               </span>
             </div>
-            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#ef4444"></span><span class="mono">0.635</span></span></div>
-            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">18.2%</span></div>
+            <div class="kv"><span class="k">Delta</span><span class="v"><span class="dot" style="background:#ef4444"></span><span class="mono">0.726</span></span></div>
+            <div class="kv"><span class="k">虚值占比</span><span class="v mono" style="color:#ef4444">10.2%</span></div>
           </div>
           <div class="card-bottom" style="justify-content:flex-end"><button class="rec-btn" onclick="toggleRec(this,'rec-US-FUTU261218C88000')">建议 ↗</button></div>
           <div class="rec-box" id="rec-US-FUTU261218C88000" style="display:none">
@@ -518,9 +526,9 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
               <div class="rec-row"><span>目标</span><span class="mono">US.FUTU261224C89000</span></div>
               <div class="rec-row"><span>行权价</span><span>88.0 → 89.0</span></div>
               <div class="rec-row"><span>到期</span><span>2026-12-24 (+6天)</span></div>
-              <div class="rec-row"><span>Bid/Ask</span><span>1.42 / 3.5</span></div>
-              <div class="rec-row"><span>Delta/IV/DTE</span><span>0.531708225 / 46.78 / 7天</span></div>
-              <div class="rec-row rec-credit"><span>净权利金</span><span class="pos">+0.41</span></div>
+              <div class="rec-row"><span>Bid/Ask</span><span>1.42 / 3.7</span></div>
+              <div class="rec-row"><span>Delta/IV/DTE</span><span>0.59569373 / 38.181 / 7天</span></div>
+              <div class="rec-row rec-credit"><span>净权利金</span><span class="pos">+0.01</span></div>
             </div>
         </div><div class="mkt-divider">🇭🇰 香港期权</div>
         <div class="opt-card">
@@ -602,7 +610,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
               <div class="rec-row"><span>行权价</span><span>21.0 → 21.5</span></div>
               <div class="rec-row"><span>到期</span><span>2026-12-24 (+6天)</span></div>
               <div class="rec-row"><span>Bid/Ask</span><span>0.35 / 0.41</span></div>
-              <div class="rec-row"><span>Delta/IV/DTE</span><span>0.433323784 / 43.004 / 7天</span></div>
+              <div class="rec-row"><span>Delta/IV/DTE</span><span>0.433297172 / 43.145 / 7天</span></div>
               <div class="rec-row rec-credit"><span>净权利金</span><span class="pos">+0.02</span></div>
             </div>
         </div>
@@ -1058,7 +1066,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
         </div>
 </div>
 
-<div class="footer">Futu Monitor · 2026-12-17 23:06:27 · 富途 OpenAPI</div>
+<div class="footer">Futu Monitor · 2026-12-17 23:12:19 · 富途 OpenAPI</div>
 
 <script>
 function toggleSection(btn, id) {
