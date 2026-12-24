@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="90">
-<title>Haoming's Portfolio Monitor — 2026-12-24 09:22:31</title>
+<title>Haoming's Portfolio Monitor — 2026-12-24 09:28:10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -225,15 +225,9 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 
 <div class="header">
   <h1>Haoming's Portfolio <span>Monitor</span></h1>
-  <span class="run-time">更新时间: 2026-12-24 09:22:31 | USD/HKD 7.8370 | <span id="live-clock"></span></span>
+  <span class="run-time">更新时间: 2026-12-24 09:28:10 | USD/HKD 7.8370 | <span id="live-clock"></span></span>
 </div>
 
-
-<div class="alert-bar">
-  <span>⚡ 需要操作：</span>
-  
-  <span><strong>3</strong> 个期权可以回购（Delta &lt; 0.1）</span>
-</div>
 
 
 <main class="dashboard-layout">
@@ -247,12 +241,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 <div id="metrics-block" class="metrics">
   <div class="mcard">
     <div class="label">净资产</div>
-    <div class="value">939,541</div>
+    <div class="value">939,446</div>
     <div class="sub">HKD</div>
   </div>
   <div class="mcard">
     <div class="label">总持仓市值</div>
-    <div class="value">2,170,385</div>
+    <div class="value">2,170,291</div>
     <div class="sub">HKD（多空绝对值）</div>
   </div>
   <div class="mcard">
@@ -262,12 +256,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
   </div>
   <div class="mcard">
     <div class="label">USD 持仓</div>
-    <div class="value">18,874</div>
-    <div class="sub">今日: <span class="pos">+4</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="pos">+4</span>，期权: <span class="pos">+0</span>）</span></div>
+    <div class="value">18,862</div>
+    <div class="sub">今日: <span class="neg">-8</span><span style="font-size:0.82em;opacity:0.75">（股票: <span class="neg">-8</span>，期权: <span class="pos">+0</span>）</span></div>
   </div>
   <div class="mcard">
     <div class="label">融资余额</div>
-    <div class="value neg">-1,230,842</div>
+    <div class="value neg">-1,230,841</div>
     <div class="sub">HKD: -993,603 | USD: -30,272</div>
   </div>
   <div class="mcard accent">
@@ -1160,9 +1154,9 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           <td class="r">100</td>
           <td class="r mono">181.10</td>
           <td class="r mono">91.63</td>
-          <td class="r neg">-8,943</td>
-          <td class="r neg">-48.6%</td>
-          <td class="r mono">9,167</td>
+          <td class="r neg">-8,955</td>
+          <td class="r neg">-48.7%</td>
+          <td class="r mono">9,155</td>
           <td style="white-space:nowrap"><span class="badge badge-hold">Call ×1</span></td>
           <td style="white-space:nowrap"><span class="badge badge-noput">未覆盖</span></td>
           <td><button class="tip-btn" onclick="toggleDetail(this,'detail-US-FUTU')">详情 ↗</button></td>
@@ -1217,8 +1211,8 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
   <div class="panel-hdr">
     <span>期权监控</span>
     
-    <span class='badge badge-close'>3 可回购</span>
     
+    <span class='badge badge-hold'>全部正常</span>
     <span class="spacer"></span>
     <span style="font-size:11px;color:var(--muted)">Delta 彩点: 🔴危险 🟡注意 🟢安全 🔵可回购</span>
     <button class="tip-btn" onclick="expandAllOpts(this)">全部展开 ↗</button>
@@ -1642,7 +1636,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2701M01350</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.317</td>
+          <td class="r mono" style="color:var(--muted)">1.321</td>
           <td>2027-01-27</td>
           <td>
             <div class="dte-wrap">
@@ -1651,20 +1645,20 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#60a5fa"></span>
-            <span class="mono">0.000</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">0.491</span>
           </td>
-          <td class="r mono">55.3%</td>
-          <td class="r mono">0.0458</td>
+          <td class="r mono">36.4%</td>
+          <td class="r mono">0.0479</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">912<span style="font-size:11px;opacity:0.75"> (+11.1%)</span></td>
-          <td><span class="status-wrap"><span class="badge badge-close">CLOSE</span> </span></td>
+          <td class="r pos">576<span style="font-size:11px;opacity:0.75"> (+7.0%)</span></td>
+          <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2701M01450</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">1.450</td>
-          <td class="r mono" style="color:var(--muted)">1.317</td>
+          <td class="r mono" style="color:var(--muted)">1.321</td>
           <td>2027-01-27</td>
           <td>
             <div class="dte-wrap">
@@ -1673,20 +1667,20 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#60a5fa"></span>
-            <span class="mono">0.000</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">0.328</span>
           </td>
-          <td class="r mono">55.3%</td>
-          <td class="r mono">0.0248</td>
+          <td class="r mono">40.4%</td>
+          <td class="r mono">0.0231</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">8,110<span style="font-size:11px;opacity:0.75"> (+76.6%)</span></td>
-          <td><span class="status-wrap"><span class="badge badge-close">CLOSE</span> </span></td>
+          <td class="r pos">8,280<span style="font-size:11px;opacity:0.75"> (+78.2%)</span></td>
+          <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇨🇳</span> <code>CN.588000C2701M01500</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">1.500</td>
-          <td class="r mono" style="color:var(--muted)">1.317</td>
+          <td class="r mono" style="color:var(--muted)">1.321</td>
           <td>2027-01-27</td>
           <td>
             <div class="dte-wrap">
@@ -1695,20 +1689,20 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#60a5fa"></span>
-            <span class="mono">0.000</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">0.259</span>
           </td>
-          <td class="r mono">55.3%</td>
-          <td class="r mono">0.0157</td>
+          <td class="r mono">41.3%</td>
+          <td class="r mono">0.0152</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">118<span style="font-size:11px;opacity:0.75"> (+1.3%)</span></td>
-          <td><span class="status-wrap"><span class="badge badge-close">CLOSE</span> </span></td>
+          <td class="r pos">413<span style="font-size:11px;opacity:0.75"> (+4.4%)</span></td>
+          <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇨🇳</span> <code>CN.588000P2701M01300</code></td>
           <td><span class="cp-tag cp-put">PUT</span></td>
           <td class="r mono">1.300</td>
-          <td class="r mono" style="color:var(--muted)">1.317</td>
+          <td class="r mono" style="color:var(--muted)">1.321</td>
           <td>2027-01-27</td>
           <td>
             <div class="dte-wrap">
@@ -1717,20 +1711,20 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#ef4444"></span>
-            <span class="mono">-1.000</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">-0.420</span>
           </td>
-          <td class="r mono">0.1%</td>
-          <td class="r mono">0.0600</td>
+          <td class="r mono">44.8%</td>
+          <td class="r mono">0.0593</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r neg">-14,868<span style="font-size:11px;opacity:0.75"> (-72.4%)</span></td>
+          <td class="r neg">-14,455<span style="font-size:11px;opacity:0.75"> (-70.4%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇨🇳</span> <code>CN.588000P2701M01350</code></td>
           <td><span class="cp-tag cp-put">PUT</span></td>
           <td class="r mono">1.350</td>
-          <td class="r mono" style="color:var(--muted)">1.317</td>
+          <td class="r mono" style="color:var(--muted)">1.321</td>
           <td>2027-01-27</td>
           <td>
             <div class="dte-wrap">
@@ -1739,13 +1733,13 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#ef4444"></span>
-            <span class="mono">-1.000</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">-0.509</span>
           </td>
-          <td class="r mono">0.1%</td>
-          <td class="r mono">0.0890</td>
-          <td class="r mono" style="color:#f59e0b">62.9%</td>
-          <td class="r neg">-3,170<span style="font-size:11px;opacity:0.75"> (-55.3%)</span></td>
+          <td class="r mono">46.9%</td>
+          <td class="r mono">0.0883</td>
+          <td class="r mono" style="color:#f59e0b">67.2%</td>
+          <td class="r neg">-3,100<span style="font-size:11px;opacity:0.75"> (-54.1%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
     </tbody>
@@ -1755,7 +1749,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 
   </section>
 </main>
-<div class="footer">Futu Portfolio Monitor — 2026-12-24 09:22:31 — 数据来源: 富途 OpenAPI</div>
+<div class="footer">Futu Portfolio Monitor — 2026-12-24 09:28:10 — 数据来源: 富途 OpenAPI</div>
 
 <script>
 // Toggle a single expandable row (detail panel or rec row)
