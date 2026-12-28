@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="90">
-<title>Haoming's Portfolio Monitor — 2026-12-28 08:52:43</title>
+<title>Haoming's Portfolio Monitor — 2026-12-28 08:58:20</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -225,9 +225,15 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 
 <div class="header">
   <h1>Haoming's Portfolio <span>Monitor</span></h1>
-  <span class="run-time">更新时间: 2026-12-28 08:52:43 | USD/HKD 7.8382 | <span id="live-clock"></span></span>
+  <span class="run-time">更新时间: 2026-12-28 08:58:20 | USD/HKD 7.8376 | <span id="live-clock"></span></span>
 </div>
 
+
+<div class="alert-bar">
+  <span>⚡ 需要操作：</span>
+  <span><strong>1</strong> 个期权需要展期</span>
+  
+</div>
 
 
 <main class="dashboard-layout">
@@ -241,12 +247,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 <div id="metrics-block" class="metrics">
   <div class="mcard">
     <div class="label">净资产</div>
-    <div class="value">973,325</div>
+    <div class="value">973,330</div>
     <div class="sub">HKD</div>
   </div>
   <div class="mcard">
     <div class="label">总持仓市值</div>
-    <div class="value">2,204,203</div>
+    <div class="value">2,204,191</div>
     <div class="sub">HKD（多空绝对值）</div>
   </div>
   <div class="mcard">
@@ -261,7 +267,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
   </div>
   <div class="mcard">
     <div class="label">融资余额</div>
-    <div class="value neg">-1,230,880</div>
+    <div class="value neg">-1,230,861</div>
     <div class="sub">HKD: -993,603 | USD: -30,272</div>
   </div>
   <div class="mcard accent">
@@ -337,7 +343,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
                   <th class="r">未实现盈亏</th><th>状态 / 建议</th>
                 </tr></thead>
                 <tbody>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH261230C350000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">350.00</td>
@@ -350,15 +356,15 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.649</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.794</span>
           </td>
-          <td class="r mono">92.8%</td>
-          <td class="r mono">15.6400</td>
-          <td class="r mono" style="color:#f59e0b">42.5%</td>
-          <td class="r pos">7,308<span style="font-size:11px;opacity:0.75"> (-21.7%)</span></td>
-          <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
-        </tr>
+          <td class="r mono">40.3%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#ef4444">13.9%</td>
+          <td class="r pos">7,308<span style="font-size:11px;opacity:0.75"> (+18.7%)</span></td>
+          <td><span class="status-wrap"><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'detail-rec-HK-TCH261230C350000')">建议 ↗</button></span></td>
+        </tr><tr id="detail-rec-HK-TCH261230C350000" style="display:none"><td colspan="12"><div class="tip-box">无正权利金展期选项，建议等待IV上升后再展期</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH270128C360000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -376,7 +382,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             <span class="mono">0.523</span>
           </td>
           <td class="r mono">30.7%</td>
-          <td class="r mono">15.0000</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-1,785<span style="font-size:11px;opacity:0.75"> (-37.6%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
@@ -432,12 +438,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.684</span>
+            <span class="mono">0.678</span>
           </td>
-          <td class="r mono">47.6%</td>
+          <td class="r mono">50.1%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#f59e0b">40.0%</td>
-          <td class="r pos">29,600<span style="font-size:11px;opacity:0.75"> (+31.6%)</span></td>
+          <td class="r mono" style="color:#f59e0b">41.7%</td>
+          <td class="r pos">29,600<span style="font-size:11px;opacity:0.75"> (+29.6%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr></tbody>
               </table>
@@ -491,12 +497,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.531</span>
+            <span class="mono">0.532</span>
           </td>
-          <td class="r mono">34.1%</td>
+          <td class="r mono">34.3%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">390<span style="font-size:11px;opacity:0.75"> (+3.3%)</span></td>
+          <td class="r pos">390<span style="font-size:11px;opacity:0.75"> (+2.9%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr></tbody>
               </table>
@@ -609,12 +615,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.784</span>
+            <span class="mono">0.823</span>
           </td>
-          <td class="r mono">61.5%</td>
+          <td class="r mono">50.2%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">19.6%</td>
-          <td class="r neg">-8,424<span style="font-size:11px;opacity:0.75"> (-94.9%)</span></td>
+          <td class="r mono" style="color:#ef4444">13.9%</td>
+          <td class="r neg">-8,424<span style="font-size:11px;opacity:0.75"> (-82.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr></tbody>
               </table>
@@ -671,7 +677,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             <span class="mono">0.428</span>
           </td>
           <td class="r mono">44.2%</td>
-          <td class="r mono">0.0600</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">120<span style="font-size:11px;opacity:0.75"> (+11.1%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
@@ -716,8 +722,8 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r mono">51.5%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">34.7%</td>
-          <td class="r neg">-2,040<span style="font-size:11px;opacity:0.75"> (-3.1%)</span></td>
+          <td class="r mono" style="color:#ef4444">31.2%</td>
+          <td class="r neg">-2,040<span style="font-size:11px;opacity:0.75"> (+2.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr></tbody>
               </table>
@@ -900,13 +906,13 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.652</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">0.638</span>
           </td>
-          <td class="r mono">45.4%</td>
+          <td class="r mono">53.2%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#f59e0b">49.1%</td>
-          <td class="r pos">516<span style="font-size:11px;opacity:0.75"> (+12.9%)</span></td>
+          <td class="r mono" style="color:#f59e0b">54.3%</td>
+          <td class="r pos">516<span style="font-size:11px;opacity:0.75"> (+3.0%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -982,12 +988,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.580</span>
+            <span class="mono">0.577</span>
           </td>
-          <td class="r mono">27.6%</td>
-          <td class="r mono">5.0500</td>
-          <td class="r mono" style="color:#f59e0b">76.4%</td>
-          <td class="r neg">-678<span style="font-size:11px;opacity:0.75"> (-160.7%)</span></td>
+          <td class="r mono">29.4%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">77.6%</td>
+          <td class="r neg">-678<span style="font-size:11px;opacity:0.75"> (-174.9%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1004,12 +1010,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">-0.712</span>
+            <span class="mono">-0.707</span>
           </td>
-          <td class="r mono">47.9%</td>
+          <td class="r mono">48.4%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">9.5%</td>
-          <td class="r pos">2,402<span style="font-size:11px;opacity:0.75"> (+17.5%)</span></td>
+          <td class="r mono" style="color:#ef4444">9.9%</td>
+          <td class="r pos">2,402<span style="font-size:11px;opacity:0.75"> (+17.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr></tbody>
               </table>
@@ -1210,9 +1216,9 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 <div class="panel">
   <div class="panel-hdr">
     <span>期权监控</span>
+    <span class='badge badge-roll'>1 需展期</span>
     
     
-    <span class='badge badge-hold'>全部正常</span>
     <span class="spacer"></span>
     <span style="font-size:11px;color:var(--muted)">Delta 彩点: 🔴危险 🟡注意 🟢安全 🔵可回购</span>
     <button class="tip-btn" onclick="expandAllOpts(this)">全部展开 ↗</button>
@@ -1236,7 +1242,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
     </thead>
     <tbody>
       <tr class="grp-row"><td colspan="12">🇭🇰 香港期权</td></tr>
-        <tr class="opt-row ">
+        <tr class="opt-row row-alert">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH261230C350000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
           <td class="r mono">350.00</td>
@@ -1249,15 +1255,15 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.649</span>
+            <span class="delta-dot" style="background:#ef4444"></span>
+            <span class="mono">0.794</span>
           </td>
-          <td class="r mono">92.8%</td>
-          <td class="r mono">15.6400</td>
-          <td class="r mono" style="color:#f59e0b">42.5%</td>
-          <td class="r pos">7,308<span style="font-size:11px;opacity:0.75"> (-21.7%)</span></td>
-          <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
-        </tr>
+          <td class="r mono">40.3%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#ef4444">13.9%</td>
+          <td class="r pos">7,308<span style="font-size:11px;opacity:0.75"> (+18.7%)</span></td>
+          <td><span class="status-wrap"><span class="badge badge-roll">ROLL</span> <button class="tip-btn" onclick="toggleDetail(this,'rec-HK-TCH261230C350000')">建议 ↗</button></span></td>
+        </tr><tr id="rec-HK-TCH261230C350000" style="display:none"><td colspan="12"><div class="tip-box">无正权利金展期选项，建议等待IV上升后再展期</div></td></tr>
         <tr class="opt-row ">
           <td><span class="market-flag">🇭🇰</span> <code>HK.TCH270128C360000</code></td>
           <td><span class="cp-tag cp-call">CALL</span></td>
@@ -1275,7 +1281,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             <span class="mono">0.523</span>
           </td>
           <td class="r mono">30.7%</td>
-          <td class="r mono">15.0000</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r neg">-1,785<span style="font-size:11px;opacity:0.75"> (-37.6%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
@@ -1294,12 +1300,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.684</span>
+            <span class="mono">0.678</span>
           </td>
-          <td class="r mono">47.6%</td>
+          <td class="r mono">50.1%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#f59e0b">40.0%</td>
-          <td class="r pos">29,600<span style="font-size:11px;opacity:0.75"> (+31.6%)</span></td>
+          <td class="r mono" style="color:#f59e0b">41.7%</td>
+          <td class="r pos">29,600<span style="font-size:11px;opacity:0.75"> (+29.6%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1316,12 +1322,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.531</span>
+            <span class="mono">0.532</span>
           </td>
-          <td class="r mono">34.1%</td>
+          <td class="r mono">34.3%</td>
           <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
-          <td class="r pos">390<span style="font-size:11px;opacity:0.75"> (+3.3%)</span></td>
+          <td class="r pos">390<span style="font-size:11px;opacity:0.75"> (+2.9%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1360,12 +1366,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.784</span>
+            <span class="mono">0.823</span>
           </td>
-          <td class="r mono">61.5%</td>
+          <td class="r mono">50.2%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">19.6%</td>
-          <td class="r neg">-8,424<span style="font-size:11px;opacity:0.75"> (-94.9%)</span></td>
+          <td class="r mono" style="color:#ef4444">13.9%</td>
+          <td class="r neg">-8,424<span style="font-size:11px;opacity:0.75"> (-82.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1385,7 +1391,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             <span class="mono">0.428</span>
           </td>
           <td class="r mono">44.2%</td>
-          <td class="r mono">0.0600</td>
+          <td class="r mono">0.0000</td>
           <td class="r mono" style="color:#60a5fa">100.0%</td>
           <td class="r pos">120<span style="font-size:11px;opacity:0.75"> (+11.1%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
@@ -1430,8 +1436,8 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r mono">51.5%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">34.7%</td>
-          <td class="r neg">-2,040<span style="font-size:11px;opacity:0.75"> (-3.1%)</span></td>
+          <td class="r mono" style="color:#ef4444">31.2%</td>
+          <td class="r neg">-2,040<span style="font-size:11px;opacity:0.75"> (+2.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1513,13 +1519,13 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
             </div>
           </td>
           <td class="r">
-            <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">0.652</span>
+            <span class="delta-dot" style="background:#22c55e"></span>
+            <span class="mono">0.638</span>
           </td>
-          <td class="r mono">45.4%</td>
+          <td class="r mono">53.2%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#f59e0b">49.1%</td>
-          <td class="r pos">516<span style="font-size:11px;opacity:0.75"> (+12.9%)</span></td>
+          <td class="r mono" style="color:#f59e0b">54.3%</td>
+          <td class="r pos">516<span style="font-size:11px;opacity:0.75"> (+3.0%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1558,12 +1564,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#22c55e"></span>
-            <span class="mono">0.580</span>
+            <span class="mono">0.577</span>
           </td>
-          <td class="r mono">27.6%</td>
-          <td class="r mono">5.0500</td>
-          <td class="r mono" style="color:#f59e0b">76.4%</td>
-          <td class="r neg">-678<span style="font-size:11px;opacity:0.75"> (-160.7%)</span></td>
+          <td class="r mono">29.4%</td>
+          <td class="r mono">0.0000</td>
+          <td class="r mono" style="color:#f59e0b">77.6%</td>
+          <td class="r neg">-678<span style="font-size:11px;opacity:0.75"> (-174.9%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr>
         <tr class="opt-row ">
@@ -1580,12 +1586,12 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
           </td>
           <td class="r">
             <span class="delta-dot" style="background:#f59e0b"></span>
-            <span class="mono">-0.712</span>
+            <span class="mono">-0.707</span>
           </td>
-          <td class="r mono">47.9%</td>
+          <td class="r mono">48.4%</td>
           <td class="r mono">0.0000</td>
-          <td class="r mono" style="color:#ef4444">9.5%</td>
-          <td class="r pos">2,402<span style="font-size:11px;opacity:0.75"> (+17.5%)</span></td>
+          <td class="r mono" style="color:#ef4444">9.9%</td>
+          <td class="r pos">2,402<span style="font-size:11px;opacity:0.75"> (+17.2%)</span></td>
           <td><span class="status-wrap"><span class="badge badge-hold">HOLD</span> </span></td>
         </tr><tr class="grp-row"><td colspan="12">🇺🇸 美股期权</td></tr>
         <tr class="opt-row ">
@@ -1749,7 +1755,7 @@ body { width: 100%; max-width: none; height: 100vh; min-height: 680px; display: 
 
   </section>
 </main>
-<div class="footer">Futu Portfolio Monitor — 2026-12-28 08:52:43 — 数据来源: 富途 OpenAPI</div>
+<div class="footer">Futu Portfolio Monitor — 2026-12-28 08:58:20 — 数据来源: 富途 OpenAPI</div>
 
 <script>
 // Toggle a single expandable row (detail panel or rec row)
